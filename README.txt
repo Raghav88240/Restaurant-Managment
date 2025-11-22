@@ -1,0 +1,1 @@
+Put 'public' folder into your webserver root (e.g., C:\\xampp\\htdocs\\restaurant_project\\public)\nImport restaurantpro.sql into phpMyAdmin and open public/index.php\nEdit api.php DB credentials if needed.
